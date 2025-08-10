@@ -1,0 +1,151 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zafor's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  
+  <canvas id="particles-js"></canvas>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">Zafor</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects1">Projects 1</a></li>
+          <li><a href="#projects2">Projects 2</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      </nav>
+    </div>
+  </header>
+
+   
+  <div id="progress-bar"></div>
+
+  <section id="home" class="hero fade-in">
+    <div class="container hero-content">
+      <div class="left-img">
+        <img src="abir_photo.jpg" alt="Zafor Photo" class="hero-img" />
+      </div>
+      <div class="right-text">
+        <h2>Hello, I'm <span class="highlight">Zafor</span></h2>
+        <h1>I am a Student</h1>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="fade-in">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Hi! I’m Abu Zafor, a Computer Science and Engineering student at Santo Mariam University of Creative Technology. I’m passionate about technology, coding, and creating innovative solutions. My interests include mobile app development, data science, and AI.
+
+      Outside the tech world, I’m a big cricket lover — inspired by Mahmudullah Riyad — and a proud supporter of Argentina in football, with Lionel Messi as my favorite player. I enjoy learning new skills, playing sports, and exploring the latest trends in technology.</p>
+    </div>
+  </section>
+
+  <section id="education" class="fade-in">
+    <div class="container">
+      <h2>Education</h2>
+      <div class="edu-grid">
+        <div class="edu-item">
+          <img src="versity.jpg" alt="University" />
+          <h3>Shanto-Mariam University of Creative Technology</h3>
+          <p>B.Sc. in Computer Science<br>2023 - Present</p>
+        </div>
+        <div class="edu-item">
+          <img src="college.jpeg" alt="College" />
+          <h3>Barisal Govt Model School And College</h3>
+          <p>Higher Secondary Certificate<br>2019 - 2021</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="projects1" class="fade-in">
+    <div class="container">
+      <h2>Projects 1</h2>
+      <div class="projects-grid">
+        <div class="project-item">
+          <img src="lib.png" alt="Project 1" />
+          <h3>Library Management System</h3>
+          <p>A C++ project that manages library books, members, and transactions with a user-friendly console interface.</p>
+          <a href="#" class="btn" target="_blank">View Project</a>
+        </div>
+        <div class="project-item">
+          <img src="smart.jpeg" alt="Project 2" />
+          <h3>Smart Dustbin</h3>
+          <p>Smart Dustbin is an automated waste management system built with C++ and Arduino sensors. It detects the presence of trash using ultrasonic sensors and automatically opens the dustbin lid</p>
+          <a href="#" class="btn" target="_blank">View Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="projects2" class="fade-in">
+    <div class="container">
+      <h2>Projects 2</h2>
+      <div class="projects-grid">
+        <div class="project-item">
+          <img src="fire.jpeg" alt="Project 3" />
+          <h3>Robot Fire Fighter Car</h3>
+          <p>An autonomous robot car designed to detect and extinguish fires using sensors and controlled via microcontroller programming.</p>
+          <a href="#" class="btn" target="_blank">View Project</a>
+        </div>
+        <div class="project-item">
+          <img src="random.jpg" alt="Project 4" />
+          <h3>Random Digit Count </h3>
+          <p>Generated pseudo-random digits (0–9) in hardware and counted occurrences in real time.</p>
+          <a href="#" class="btn" target="_blank">View Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <div class="container">
+      <h2>Contact</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+
+      <a href="resume.pdf" download class="download-btn">Download Resume</a>
+
+      <div class="social-links">
+        <a href="https://www.facebook.com/ahmed.abir.570306" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/abu-zafor-832ab4330/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/yourprofile" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </section>
+
+   
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+      <path d="M0,0 C480,100 960,0 1440,100 L1440,0 L0,0 Z" fill="#111"></path>
+    </svg>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Zafor. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
